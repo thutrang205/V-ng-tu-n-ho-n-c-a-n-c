@@ -1,0 +1,6 @@
+{
+  "name": "Vòng Tuần Hoàn Của Nước — Water Explorers",
+  "description": "Sơ đồ tương tác kéo thả tìm hiểu vòng tuần hoàn của nước dành cho học sinh lớp 4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
